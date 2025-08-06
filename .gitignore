@@ -1,0 +1,17 @@
+# Ignore Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv
+*.log
+
+# VSCode or editor junk
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db

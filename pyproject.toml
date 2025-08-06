@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchfx"
+version = "0.1.0"
+authors = [{ name="Lampe", email="lampe0x@gmail.com" }]
+description = "My own custom patching with positions."
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
