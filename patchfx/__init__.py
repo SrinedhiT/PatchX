@@ -1,3 +1,5 @@
-from .core import create_patches
+from .core import PatchCompute
+from .utils import calc_min_padding
+from .patch import Patch
 
-__all__ = ["create_patches"]
+__all__ = ["PatchCompute", "Patch", "calc_min_padding"]
